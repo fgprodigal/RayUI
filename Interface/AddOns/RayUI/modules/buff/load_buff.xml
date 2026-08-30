@@ -3,6 +3,7 @@
 		<Size x="26" y="26"/>
 		<Attributes>
 			<Attribute name="type2" value="cancelaura"/>
+			<Attribute name="desaturate" type="boolean" value="false"/>
 		</Attributes>
 		<Scripts>
 			<OnLoad>
